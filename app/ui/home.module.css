@@ -1,0 +1,23 @@
+/* Human figure composed of multiple elements */
+.shape {
+  width: 200px;
+  height: 300px;
+  position: relative;
+  margin: 20px auto;
+}
+
+
+
+/* Body */
+.shape::after {
+  content: '';
+  position: absolute;
+  width: 40px;
+  height: 80px;
+  background-color: #4a90e2;
+  top: 70px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
